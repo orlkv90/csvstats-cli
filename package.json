@@ -1,0 +1,16 @@
+{
+  "name": "csvstats-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Print column counts, null counts and numeric ranges for a CSV file.",
+  "author": "Gavin Mercer",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  }
+}
